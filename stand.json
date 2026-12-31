@@ -1,0 +1,20 @@
+{
+ "geld": 1000.0,
+ "pos": {},
+ "hoch": 1000.0,
+ "pausiert": false,
+ "letzter_tag": 1798588800,
+ "start": {
+  "tag": 1798588800,
+  "preise": {
+   "Bitcoin": 47144.9,
+   "Ethereum": 1505.3
+  }
+ },
+ "verlauf": [
+  [
+   1798588800,
+   1000.0
+  ]
+ ]
+}
