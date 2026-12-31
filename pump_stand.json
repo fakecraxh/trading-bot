@@ -1,27 +1,25 @@
 {
- "geld": 85.0,
- "pos": {
-  "3YswiqACiJAGteCMfDPuwbdgwrr3KCoVxLZ57QdEzggQ": {
-   "name": "2027",
-   "token": "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump",
-   "menge": 64413.34094765866,
-   "kosten": 15.0,
-   "einstieg": 0.00022799399355458887,
-   "hoch": 0.00022799399355458887,
-   "seit": 1798738716.1312633,
-   "gesehen": 1798738716.1312635,
-   "wert": 14.378578591864198
-  }
- },
+ "geld": 85.08025158907203,
+ "pos": {},
  "start": 1798738580.5691776,
  "gehandelt": {
   "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump": 1798738716.1312652
  },
- "fertig": [],
+ "fertig": [
+  [
+   "2027",
+   -14.92,
+   -99.5
+  ]
+ ],
  "verlauf": [
   [
    1798738716,
    99.38
+  ],
+  [
+   1798757980,
+   85.08
   ]
  ]
 }
