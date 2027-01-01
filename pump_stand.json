@@ -1,21 +1,8 @@
 {
- "geld": 66.4151577950821,
- "pos": {
-  "E1ppz2gQW7iy2BSuanEnvmFPuE4GkVH1VmqFkRmRBqLQ": {
-   "name": "FARTYBIRD",
-   "token": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump",
-   "menge": 47942.53244413884,
-   "kosten": 11.720321963838016,
-   "einstieg": 0.00023939856828341603,
-   "hoch": 0.00023939856828341603,
-   "seit": 1798807777.6782775,
-   "gesehen": 1798807777.6782775,
-   "wert": 11.239634587079697
-  }
- },
+ "geld": 66.47637509037816,
+ "pos": {},
  "start": 1798738580.5691776,
  "gehandelt": {
-  "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump": 1798738716.1312652,
   "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": 1798775254.2517214,
   "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump": 1798807777.6782804
  },
@@ -29,6 +16,11 @@
    "free",
    -6.94,
    -54.4
+  ],
+  [
+   "FARTYBIRD",
+   -11.66,
+   -99.5
   ]
  ],
  "verlauf": [
@@ -47,6 +39,10 @@
   [
    1798807777,
    77.65
+  ],
+  [
+   1798835898,
+   66.48
   ]
  ]
 }
