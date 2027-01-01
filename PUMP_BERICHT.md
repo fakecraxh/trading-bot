@@ -1,14 +1,14 @@
 # Pump.fun-Bot – virtuelles Geld
 
-Stand: 31.12.2026 22:59 UTC, gestartet 31.12.2026 17:36 UTC
+Stand: 01.01.2027 03:54 UTC, gestartet 31.12.2026 17:36 UTC
 
-- **Bot:** 85.08 $ von 100 $ (-14.92 %)
-- **Freies Geld:** 85.08 $
-- **Zuletzt durchsucht:** 172 Pump.fun-Coins, davon 0 mit Kaufsignal
+- **Bot:** 84.33 $ von 100 $ (-15.67 %)
+- **Freies Geld:** 72.32 $
+- **Zuletzt durchsucht:** 152 Pump.fun-Coins, davon 0 mit Kaufsignal
 
 ## Offene Positionen
 
-- keine
+- free: Einsatz 12.76 $, jetzt 12.01 $
 
 ## Bilanz
 

@@ -1,9 +1,22 @@
 {
- "geld": 85.08025158907203,
- "pos": {},
+ "geld": 72.31821385071123,
+ "pos": {
+  "3cv9D6evbZzEg7rar3hkr2erPKfDy5BhjeiG2dxeNJpn": {
+   "name": "free",
+   "token": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+   "menge": 95004.29719596535,
+   "kosten": 12.762037738360805,
+   "einstieg": 0.00013150927517643394,
+   "hoch": 0.00014671246658751864,
+   "seit": 1798775254.251718,
+   "gesehen": 1798775539.679017,
+   "wert": 12.008282842721853
+  }
+ },
  "start": 1798738580.5691776,
  "gehandelt": {
-  "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump": 1798738716.1312652
+  "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump": 1798738716.1312652,
+  "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": 1798775254.2517214
  },
  "fertig": [
   [
@@ -20,6 +33,10 @@
   [
    1798757980,
    85.08
+  ],
+  [
+   1798775692,
+   84.33
   ]
  ]
 }
