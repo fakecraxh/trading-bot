@@ -1,19 +1,19 @@
 # Pump.fun-Bot – virtuelles Geld
 
-Stand: 01.01.2027 03:54 UTC, gestartet 31.12.2026 17:36 UTC
+Stand: 01.01.2027 12:49 UTC, gestartet 31.12.2026 17:36 UTC
 
-- **Bot:** 84.33 $ von 100 $ (-15.67 %)
-- **Freies Geld:** 72.32 $
-- **Zuletzt durchsucht:** 152 Pump.fun-Coins, davon 0 mit Kaufsignal
+- **Bot:** 77.65 $ von 100 $ (-22.35 %)
+- **Freies Geld:** 66.42 $
+- **Zuletzt durchsucht:** 169 Pump.fun-Coins, davon 1 mit Kaufsignal
 
 ## Offene Positionen
 
-- free: Einsatz 12.76 $, jetzt 12.01 $
+- FARTYBIRD: Einsatz 11.72 $, jetzt 11.24 $
 
 ## Bilanz
 
-- Abgeschlossene Trades: 1, davon mit Gewinn: 0
-- Bester Trade: 2027 -99.5 % (-14.92 $)
+- Abgeschlossene Trades: 2, davon mit Gewinn: 0
+- Bester Trade: free -54.4 % (-6.94 $)
 - Schlechtester Trade: 2027 -99.5 % (-14.92 $)
 - Bester/schlechtester Tag: erst nach 24 Stunden
 

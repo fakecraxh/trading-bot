@@ -1,28 +1,34 @@
 {
- "geld": 72.31821385071123,
+ "geld": 66.4151577950821,
  "pos": {
-  "3cv9D6evbZzEg7rar3hkr2erPKfDy5BhjeiG2dxeNJpn": {
-   "name": "free",
-   "token": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
-   "menge": 95004.29719596535,
-   "kosten": 12.762037738360805,
-   "einstieg": 0.00013150927517643394,
-   "hoch": 0.00014671246658751864,
-   "seit": 1798775254.251718,
-   "gesehen": 1798775539.679017,
-   "wert": 12.008282842721853
+  "E1ppz2gQW7iy2BSuanEnvmFPuE4GkVH1VmqFkRmRBqLQ": {
+   "name": "FARTYBIRD",
+   "token": "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump",
+   "menge": 47942.53244413884,
+   "kosten": 11.720321963838016,
+   "einstieg": 0.00023939856828341603,
+   "hoch": 0.00023939856828341603,
+   "seit": 1798807777.6782775,
+   "gesehen": 1798807777.6782775,
+   "wert": 11.239634587079697
   }
  },
  "start": 1798738580.5691776,
  "gehandelt": {
   "CHnAHUjXFY85wfd67QcyLobkFvhcMg6nfQ7wfnoqpump": 1798738716.1312652,
-  "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": 1798775254.2517214
+  "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": 1798775254.2517214,
+  "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump": 1798807777.6782804
  },
  "fertig": [
   [
    "2027",
    -14.92,
    -99.5
+  ],
+  [
+   "free",
+   -6.94,
+   -54.4
   ]
  ],
  "verlauf": [
@@ -37,6 +43,10 @@
   [
    1798775692,
    84.33
+  ],
+  [
+   1798807777,
+   77.65
   ]
  ]
 }
