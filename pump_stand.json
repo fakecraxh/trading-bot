@@ -1,10 +1,22 @@
 {
- "geld": 66.47637509037816,
- "pos": {},
+ "geld": 56.50491882682143,
+ "pos": {
+  "7iTuk7JjEkS1JPBGeyc1JojqNdDCf3wbbKVLW3mVtSoM": {
+   "name": "Greg",
+   "token": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
+   "menge": 67617.84646067431,
+   "kosten": 9.971456263556723,
+   "einstieg": 0.0001443906201158638,
+   "hoch": 0.0001443906201158638,
+   "seit": 1798878996.0627398,
+   "gesehen": 1798878996.0627398,
+   "wert": 9.559827613865538
+  }
+ },
  "start": 1798738580.5691776,
  "gehandelt": {
-  "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": 1798775254.2517214,
-  "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump": 1798807777.6782804
+  "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump": 1798807777.6782804,
+  "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798878996.062742
  },
  "fertig": [
   [
@@ -47,6 +59,10 @@
   [
    1798854335,
    66.48
+  ],
+  [
+   1798878996,
+   66.06
   ]
  ]
 }
