@@ -1,22 +1,34 @@
 {
- "geld": 56.50491882682143,
+ "geld": 48.10182935238374,
  "pos": {
-  "7iTuk7JjEkS1JPBGeyc1JojqNdDCf3wbbKVLW3mVtSoM": {
-   "name": "Greg",
-   "token": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
-   "menge": 67617.84646067431,
-   "kosten": 9.971456263556723,
-   "einstieg": 0.0001443906201158638,
-   "hoch": 0.0001443906201158638,
-   "seit": 1798878996.0627398,
-   "gesehen": 1798878996.0627398,
-   "wert": 9.559827613865538
+  "2xTvP8iA3CeCbgxFpf1t97piEyq4f59HjQv7Xe62smUw": {
+   "name": "GROKCADE",
+   "token": "6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump",
+   "menge": 116810.08827933714,
+   "kosten": 10.262220747130323,
+   "einstieg": 8.600433724556082e-05,
+   "hoch": 9.124720876202695e-05,
+   "seit": 1798904992.8546824,
+   "gesehen": 1798905278.2819185,
+   "wert": 8.852448308626569
+  },
+  "76HrenBtCmQTyCjo96U9aHvL7yFQK5pGbXRpAy9m9XQf": {
+   "name": "AF",
+   "token": "7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump",
+   "menge": 131995.2577011211,
+   "kosten": 10.050754881354761,
+   "einstieg": 7.453658439357709e-05,
+   "hoch": 7.453658439357709e-05,
+   "seit": 1798905399.3874867,
+   "gesehen": 1798905399.387487,
+   "wert": 9.630912560563148
   }
  },
  "start": 1798738580.5691776,
  "gehandelt": {
-  "Dz1PP5b9ZnyiGrowD6CWc8PmfFMkdABBdapmZt3apump": 1798807777.6782804,
-  "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798878996.062742
+  "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798878996.062742,
+  "6tJh8FfGognvEbMKmgSPWguH3kFGxLnizSKdvKJApump": 1798904992.8546855,
+  "7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump": 1798905399.3874896
  },
  "fertig": [
   [
@@ -33,6 +45,11 @@
    "FARTYBIRD",
    -11.66,
    -99.5
+  ],
+  [
+   "Greg",
+   1.94,
+   19.4
   ]
  ],
  "verlauf": [
@@ -63,6 +80,10 @@
   [
    1798878996,
    66.06
+  ],
+  [
+   1798905399,
+   66.59
   ]
  ]
 }
